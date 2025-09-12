@@ -1,0 +1,11 @@
+.breadcrumb-section{
+    height: 260px;
+}
+
+.container{
+    margin: 150px 550px;
+}
+
+.breadcrumb-section p h1{
+    color: red;
+}

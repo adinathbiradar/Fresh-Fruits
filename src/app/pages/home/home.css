@@ -1,0 +1,221 @@
+
+/* Background image full page */
+.home-banner {
+  background: url('../../assets/assorted-mixed-fruits.jpg') no-repeat center center/cover;
+  width: 100%;
+  height: calc(100vh - 70px);  /* full viewport minus navbar height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  margin: 0; /* remove extra margin */
+  padding: 0;
+}
+
+/* Optional dark overlay */
+.home-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.banner-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn-primary {
+  background-color: #ff7f11;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-primary-cart {
+  background-color: #ff7f11;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 25px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  
+}
+
+.btn-primary:hover {
+  background-color: #e76e00;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #ff7f11;
+  color: #ff7f11;
+  padding: 12px 25px;
+  border-radius: 25px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: #ff7f11;
+  color: #fff;
+}
+
+/*list section*/
+
+.list-section{
+  background: #f9f9f9;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.list-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+.col{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.list-icon {
+  font-size: 28px;
+  color: #ff7f11;
+}
+
+.content h3{
+  font-size: 18px;
+  font-weight: 600; 
+}
+
+.content p{
+  font-size: 14px;
+  color: #666;
+}
+
+/* product-section */
+
+.product-section{
+  
+  text-align: center;
+  margin-bottom: 150px;
+  margin-top: 50px;
+}
+
+.product-section h2{
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.cart-grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding-top: 40px;
+}
+
+
+
+.fruit-cart {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  width: 250px;
+  
+}
+
+.fruit-cart:hover{
+  transform: translateY(-5px);
+}
+
+.fruit-cart img{
+  width: 60%;
+  height: 150px;
+}
+
+.cart-body{
+  padding: 15px;
+}
+
+.cart-body h2{
+  margin: 8px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.cart-body p{
+  color: #888;
+  margin: 0.2rem 0;
+}
+
+.shop-banner {
+  position: relative;
+  background-color: #f5f5f5;
+  background-image: url(../../assets/1.jpg);
+  background-size: cover;
+  padding: 110px 0px 115px;
+  height: 250px;
+}
+
+.shop-banner h3 {
+  position: relative;
+  font-size: 50px;
+  line-height: 1.2em;
+  margin-bottom: 0px;
+}
+
+.shop-banner .sale-percent {
+  position: relative;
+  font-size: 60px;
+  font-weight: 700;
+  color: #F28123;
+}
+
+.shop-banner .sale-percent span {
+  position: relative;
+  font-size: 24px;
+  line-height: 1.1em;
+  color: #051922;
+  font-weight: 400;
+  text-align: center;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.container{
+  padding-left: 50px;
+}
+
